@@ -7,7 +7,7 @@ package io.opentelemetry.android.agent.session
 
 import io.opentelemetry.android.session.Session
 
-internal interface SessionStorage {
+interface SessionStorage {
     fun get(): Session
 
     fun save(newSession: Session)

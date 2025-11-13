@@ -15,7 +15,7 @@ import java.util.Collections.synchronizedList
 import kotlin.random.Random
 import kotlin.time.Duration
 
-internal class SessionManager(
+public class SessionManager(
     private val clock: Clock = Clock.getDefault(),
     private val sessionStorage: SessionStorage = InMemorySessionStorage(),
     private val timeoutHandler: SessionIdTimeoutHandler,

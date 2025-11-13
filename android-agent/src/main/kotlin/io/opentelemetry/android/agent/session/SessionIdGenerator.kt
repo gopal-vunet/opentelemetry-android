@@ -5,6 +5,6 @@
 
 package io.opentelemetry.android.agent.session
 
-internal fun interface SessionIdGenerator {
+fun interface SessionIdGenerator {
     fun generateSessionId(): String
 }

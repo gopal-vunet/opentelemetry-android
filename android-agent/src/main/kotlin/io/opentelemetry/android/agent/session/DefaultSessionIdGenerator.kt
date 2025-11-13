@@ -8,7 +8,7 @@ package io.opentelemetry.android.agent.session
 import io.opentelemetry.api.trace.TraceId
 import kotlin.random.Random
 
-internal class DefaultSessionIdGenerator(
+class DefaultSessionIdGenerator(
     private val random: Random,
 ) : SessionIdGenerator {
     override fun generateSessionId(): String {

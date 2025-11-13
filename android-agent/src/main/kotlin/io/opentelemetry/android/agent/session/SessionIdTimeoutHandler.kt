@@ -24,7 +24,7 @@ import kotlin.time.Duration
  * Consequently, when the app spent >15 minutes without any activity (spans) in the background,
  * after moving to the foreground the first span should trigger the sessionId timeout.
  */
-internal class SessionIdTimeoutHandler(
+public class SessionIdTimeoutHandler(
     private val clock: Clock,
     private val sessionBackgroundInactivityTimeout: Duration,
 ) : ApplicationStateListener {
@@ -36,7 +36,7 @@ internal class SessionIdTimeoutHandler(
 
     // for testing
     @OptIn(Incubating::class)
-    internal constructor(sessionConfig: SessionConfig) : this(
+    constructor(sessionConfig: SessionConfig) : this(
         Clock.getDefault(),
         sessionConfig.backgroundInactivityTimeout,
     )
